@@ -1,0 +1,32 @@
+{
+  "name": "kl-lang",
+  "displayName": "KL Language",
+  "description": "Syntax highlighting for the KL programming language",
+  "version": "0.0.1",
+  "publisher": "kempedron",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kempedron/kl-lang"
+  },
+  "engines": {
+    "vscode": "^1.50.0"
+  },
+  "categories": ["Programming Languages"],
+  "contributes": {
+    "languages": [
+      {
+        "id": "kl",
+        "aliases": ["KL", "kl"],
+        "extensions": [".kl"],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "kl",
+        "scopeName": "source.kl",
+        "path": "./syntaxes/kl.tmLanguage.json"
+      }
+    ]
+  }
+}
